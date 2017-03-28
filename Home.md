@@ -1,7 +1,7 @@
 Welcome to the YoApp wiki!
 
 # Backend
-The Backend of YoApp consist of 3 main Services that run independently as App instances.
+The Backend of YoApp consist of 3 main Services that run independently as App instances driven by a shared SQL Database.
 ## Services
 ### Identity
 Responsible for handling the initial user verification, serving OAuth2 bearer tokens and user account management.
