@@ -6,8 +6,8 @@ This ASP.NET Core Service is responsible for:
 * [Account API](#account)
 
 ## Verification
-The user verification is handled similar to WhatsApp via an SMS code.
-Activating the challenge will send a SMS to the user provided phone number which contains a server side generated security key which can be used on the resolve endpoint. On success the client can start requesting OAuth tokens.
+The user verification story is handled similar to WhatsApp via an SMS code.
+Initiating a verification challenge will send a SMS to the provided phone number which contains a server side generated 6-digit security code which must be used on the resolve endpoint. On success the client can start requesting OAuth tokens.
 
 ### SMS
 YoApp provides an implementation if ISmsSender for the Twilio messaging service which is used by default when deployed.
