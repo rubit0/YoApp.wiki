@@ -8,7 +8,8 @@ To send messages, the client must call to an API endpoint which is more reliable
 Due to using SignalR, this ASP.NET Core service must target the full .NET framework.
 
 ## Hubs
-> Main
+**Main**
+
 This is currently the only Hub on which all clients must listen to in order to receive messages.
 
 ## API
