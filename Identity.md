@@ -1,6 +1,6 @@
 # Identity Service
 
-The Identity Service is responsible for:
+This ASP.NET Core Service is responsible for:
 * [Verification](#verification)
 * [OAuth2 Authentication](#authorization)
 * [Account API](#account)
@@ -9,12 +9,15 @@ The Identity Service is responsible for:
 The user verification is handled similar to WhatsApp via an SMS code.
 Activating the challenge will send a SMS to the user provided phone number which contains a server side generated security key which can be used on the resolve endpoint. On success the client can start requesting OAuth tokens.
 
+### SMS
+YoApp provides an implementation if ISmsSender for the Twilio messaging service which is used by default when deployed.
+
 ### API
 
 | URL                      | Method | Params              | Success | Error       |
 |--------------------------|--------|---------------------|---------|-------------|
 | /verification/challenge/ | POST   | challengeDto (json) | OK      | Bad Request |
-| /verification/resolve/   | POST   | resolveDto (json)   | OK       | Bad Request |
+| /verification/resolve/   | POST   | resolveDto (json)   | OK      | Bad Request |
 
 ## Authorization
 
