@@ -1,6 +1,6 @@
 # Friends Discovery Service
 
-This Service allows a client to discover other users as friends via phone-numbers.
+This ASP.NET Core Service allows a client to discover other users as friends via phone-numbers.
 It's a very simple API, so let's get straight in to the meat:
 
 ## Batch Request
