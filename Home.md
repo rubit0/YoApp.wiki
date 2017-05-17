@@ -1,5 +1,7 @@
 Welcome to the YoApp wiki!
 
+![YoApp Logo](https://github.com/rubit0/YoApp/blob/master/assets/App%20Icons/export/splash_icon.png?raw=true)
+
 # Backend
 The Backend of YoApp consist of 3 ASP.NET Core micro-services driven by a shared SQL Database.
 
@@ -12,3 +14,7 @@ API for friends discovery.
 Offers a messaging API and a one-way real-time communication channel.
 
 # Clients
+![](https://github.com/rubit0/YoApp/blob/master/assets/UI/yoapp_setup-intro.gif?raw=true)
+![](https://github.com/rubit0/YoApp/blob/master/assets/UI/yoapp_setup-complete.gif?raw=true)
+
+
