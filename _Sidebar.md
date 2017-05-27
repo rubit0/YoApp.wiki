@@ -16,7 +16,7 @@
 ***
 ### Infrastructure
 
-* [Dev Environment](https://github.com/rubit0/YoApp/wiki/Development-Environment)
+* [Core](https://github.com/rubit0/YoApp/wiki/Core)
 
 ***
 ### Misc
