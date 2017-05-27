@@ -1,6 +1,6 @@
 ![YoApp Logo](https://github.com/rubit0/YoApp/blob/master/assets/App%20Icons/export/splash_icon.png?raw=true)
 
-## [Home](https://github.com/rubit0/YoApp/wiki/Home)  
+***
 
 ### Backend
 
