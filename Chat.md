@@ -9,9 +9,13 @@ Clients can send messages via an reliable API endpoint.
 
 This is currently the only Hub on which all clients can listen for incoming messages.
 
+| Hub Name      | Payload           | Intent                   |
+|---------------|-------------------|--------------------------|
+| Main          | string:Message    | Receive Messages         |
+
 ## API
 
 
 | URL               | Method | Params              | Success | Error       |
 |-------------------|--------|---------------------|---------|-------------|
-| /messages/send/    | POST   | receiver, message   | OK      | Bad Request |
+| /messages/send/   | POST   | receiver, message   | OK      | Bad Request |
