@@ -2,7 +2,7 @@
 
 ***
 
-### Backend
+### Services
 
 * [Identity](https://github.com/rubit0/YoApp/wiki/Identity)
 * [Friends](https://github.com/rubit0/YoApp/wiki/Friends)
