@@ -1,5 +1,3 @@
-# Data
-
 This is the data repository for the backend projects.  
 Powered by Entity Framework Core, this repository follows the Code First approach, so all Migrations can be found here.
 
