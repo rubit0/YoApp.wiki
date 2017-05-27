@@ -1,5 +1,3 @@
-# Identity Service
-
 This ASP.NET Core Service is responsible for:
 * [Verification](#verification)
 * [OAuth2 Authentication](#authorization)
