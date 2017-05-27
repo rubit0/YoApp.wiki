@@ -5,9 +5,6 @@ This means that a client can only receives messages from SignalR hubs but not vi
 Clients can send messages via an reliable API endpoint.
 
 ## Hubs
-**Main**
-
-This is currently the only Hub on which all clients can listen for incoming messages.
 
 | Hub Name      | Payload           | Intent                   |
 |---------------|-------------------|--------------------------|
