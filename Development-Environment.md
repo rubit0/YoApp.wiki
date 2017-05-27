@@ -1,5 +1,3 @@
-# Development Environment
-
 ## Hardware
 To work with this big code Solution and debug the Xamarin clients, you should sport at least:
 * 8GB of RAM 
