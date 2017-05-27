@@ -1,0 +1,1 @@
+YoApp uses Xamarin as a cross-platform client solution. In this particular case we use Xamarin Forms with a PCL which get's consumed by the Android and iOS project.
