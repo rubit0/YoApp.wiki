@@ -1,5 +1,3 @@
-# Infrastructure - Core
-
 The Core project contains all relevant Domain Models and general Utilities.
 
 * [Extensions](#extensions)
