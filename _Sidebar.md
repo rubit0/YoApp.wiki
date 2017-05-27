@@ -18,6 +18,7 @@
 
 * [Core](https://github.com/rubit0/YoApp/wiki/Core)
 * [Data](https://github.com/rubit0/YoApp/wiki/Data)
+* [Dtos](https://github.com/rubit0/YoApp/wiki/Dtos)
 
 ***
 ### Misc
