@@ -24,3 +24,4 @@
 ### Misc
 
 * [Dev Environment](https://github.com/rubit0/YoApp/wiki/Development-Environment)
+* [Restoring Project](https://github.com/rubit0/YoApp/wiki/Restoring-Project)
