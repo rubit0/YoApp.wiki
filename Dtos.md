@@ -1,0 +1,1 @@
+Contains all Data Transfer Objects with clients can consume the services REST API endpoints.
